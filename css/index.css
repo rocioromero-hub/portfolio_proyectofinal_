@@ -76,7 +76,26 @@ body{
 }
 
 
+@media (max-width: 1024px){
+
+    .Cover{
+        
+       max-width: fit-content;
+       min-height: fit-content;
+    }
+
+}
+
 @media (max-width: 768px){
+
+    .Cover{
+        
+       max-width: fit-content;
+       min-height: fit-content;
+    }
+}
+
+@media (max-width: 360px){
 
     .Cover{
         
@@ -117,7 +136,6 @@ body{
         font-size: var(--main-titles-size);
 
         .Header-surname{
-            width: 30%;
             background-color: #FFDD57;
 
             padding: .625rem;
@@ -132,17 +150,22 @@ body{
         
     }
 
-    @media (max-width: 767px) {
+    @media (max-width: 768px) {
         .Header-h1{
             font-size: 3.125rem;
+        }
+    }
+
+    @media (max-width: 360px) {
+        .Header-h1{
+            font-size: 2rem;
         }
     }
 
 
     .Header-description{
 
-        width: 50%;
-        min-height: 10vh;
+        width: 600px;
         padding: .625rem;
 
         font-family: var(--descriptions);
@@ -152,13 +175,24 @@ body{
 
     @media (max-width: 1024px) {
         .Header-description{
-           
+            width: 500px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .Header-description{
+            width: 400px;
+        }
+    }
+
+    @media (max-width: 360px) {
+        .Header-description{
+            width: 300px;
         }
     }
 
     .Category{
 
-        width: 50%;
         min-height: 3vh;
         padding: .625rem;
 
@@ -172,9 +206,6 @@ body{
         gap: 1.25rem;
         
         .Category-button{
-
-            width: 105%;
-            min-height: 3vh;
             padding: .625rem;
 
             border: .0625rem solid #0B1320;
