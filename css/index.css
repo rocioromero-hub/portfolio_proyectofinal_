@@ -2,17 +2,24 @@
     scroll-behavior: smooth;
     font-size:100%;
     font-family: system-ui;
+    
+    /*Colores*/
 
-    --main-titles: "Climate Crisis", sans-serif;
-    --main-titles-color: #0B1320;
-    --main-titles-size: 5.625rem;
+    --color-dark-blue: #0B1320;
+    --color-beige:  #F6F3EA;
+    --color-yellow: #FFDD57;
+    --color-light-blue: #3A506B;
 
+    /*Tipografías*/
+
+    --titles: "Climate Crisis", sans-serif;
     --descriptions: "Didact Gothic", sans-serif;
-    --description-color: #0B1320;
-    --description-size: 1rem;
+    
 
-    --project-titles: "Climate Crisis", sans-serif;
-    --project-titles-color: #0B1320;
+    /*Tamaños*/
+    
+    --titles-size: 5.625rem;
+    --description-size: 1rem;
     --project-titles-size: 1.1875rem;
 }
 *{
@@ -63,7 +70,7 @@ button , label{
 }
 
 body{
-    background-color: #F6F3EA;
+    background-color: var(--color-beige);
 }
 
 .Cover{
@@ -71,7 +78,7 @@ body{
     width: 100%;
     min-height: 70vh;
 
-    background-image: url(assets/Imagen-de-portada.webp);
+    background-image: url(../assets/Imagen-de-portada.webp);
 
 }
 
@@ -118,7 +125,7 @@ body{
     gap: 1.25rem;
     padding: .625rem;
 
-    border: outset #F6F3EA;
+    border: outset var(--color-beige);
 
     .Header-h1{
 
@@ -131,13 +138,12 @@ body{
         gap: .625rem;
         padding: .625rem;
 
-        font-family: var(--main-titles);
-        color: var(--main-titles-color);
-        font-size: var(--main-titles-size);
+        font-family: var(--titles);
+        color: var(--color-dark-blue);
+        font-size: var(--titles-size);
 
         .Header-surname{
-            background-color: #FFDD57;
-
+            background-color: var(--color-yellow);
             padding: .625rem;
         }
 
@@ -169,7 +175,7 @@ body{
         padding: .625rem;
 
         font-family: var(--descriptions);
-        color: var(--description-color);
+        color: var(--color-dark-blue);
         font-size: var(--description-size);
     }
 
@@ -187,7 +193,7 @@ body{
 
     @media (max-width: 360px) {
         .Header-description{
-            width: 300px;
+            width: 200px;
         }
     }
 
@@ -208,21 +214,21 @@ body{
         .Category-button{
             padding: .625rem;
 
-            border: .0625rem solid #0B1320;
+            border: .0625rem solid var(--color-dark-blue);
 
             border-radius: 2.5rem;
             text-align: center;
 
             font-family: var(--descriptions);
-            color: var(--description-color);
+            color: var(--color-dark-blue);
             font-size: var(--description-size);
 
         }
 
         .Category-button:hover{
 
-            background-color: #3A506B;
-            color: #F6F3EA;
+            background-color: var(--color-light-blue);
+            color: var(--color-beige);
         }
         
         }
@@ -242,14 +248,10 @@ body{
     gap: .625rem;
     padding: .625rem;
 
-    border: outset #F6F3EA;
+    border: outset var(--color-beige);
 
     .About-h2{
-
-        width: 100%;
-        min-width: 62.5rem;
-        min-height: 5vh;
-
+        
         display: flex;
         flex-flow: column nowrap;
         justify-content: start;
@@ -258,13 +260,13 @@ body{
         gap: .625rem;
         padding: .625rem;
 
-        font-family: var(--main-titles);
-        color: var(--main-titles-color);
-        font-size: var(--main-titles-size);
+        font-family: var(--titles);
+        color: var(--color-dark-blue);
+        font-size: var(--titles-size);
 
         .About-subtitle{
 
-            background-color: #FFDD57;
+            background-color: var(--color-yellow);
 
             padding: .625rem;
         }
@@ -291,7 +293,7 @@ body{
             padding: .625rem;
 
             font-family: var(--descriptions);
-            color: var(--description-color);
+            color: var(--color-dark-blue);
             font-size: var(--description-size);
         }
     }
@@ -309,7 +311,7 @@ body{
         .Tool{
 
             width: 75%;
-            border: .0625rem solid #0B1320;
+            border: .0625rem solid var(--color-dark-blue);
             gap: .3125rem;
             padding: .625rem;
 
@@ -319,7 +321,7 @@ body{
             align-items: center;
 
             font-family: var(--descriptions);
-            color: var(--description-color);
+            color: var(--color-dark-blue);
             font-size: var(--description-size);
 
             .Tool-icon{
@@ -350,7 +352,7 @@ body{
     gap: .625rem;
     padding: .625rem;
 
-    border: outset #F6F3EA;
+    border: outset var(--color-beige);
 
     .Design-h2{
 
@@ -365,13 +367,13 @@ body{
         gap: .625rem;
         padding: .625rem;
 
-        font-family: var(--main-titles);
-        color: var(--main-titles-color);
-        font-size: var(--main-titles-size);
+        font-family: var(--titles);
+        color: var(--color-dark-blue);
+        font-size: var(--titles-size);
 
         .Design-subtitle{
 
-            background-color: #FFDD57;
+            background-color: var(--color-yellow);
 
             padding: .625rem;
         }
@@ -393,7 +395,7 @@ body{
 
             width: 80%;
             min-height: 5vh;
-            border: .0625rem solid #0B1320;
+            border: .0625rem solid var(--color-dark-blue);
 
             display: flex;
             flex-flow: column nowrap;
@@ -406,15 +408,15 @@ body{
 
             .Project-subtitle{
                 
-                font-family: var(--project-titles);
+                font-family: var(--titles);
                 font-size: var(--project-titles-size);
-                color: var(--project-titles-color);
+                color: var(--color-dark-blue);
             }
 
             .Project-description{
 
                 font-family: var(--descriptions);
-                color: var(--description-color);
+                color: var(--color-dark-blue);
                 font-size: var(--description-size);
             }
 
@@ -422,8 +424,6 @@ body{
 
                 width: 100%;
                 min-height: 30vh;
-
-                background-color: aquamarine;
             }
 
             .Project-button{
@@ -436,14 +436,14 @@ body{
                 text-align: center;
 
                 font-family: var(--descriptions);
-                color: var(--description-color);
+                color: var(--color-dark-blue);
                 font-size: var(--description-size);
             }
 
             .Project-button:hover{
                     
-                background-color: #3A506B;
-                color: #F6F3EA;
+                background-color: var(--color-light-blue);
+                color: var(--color-beige);
             }
         }
     }
@@ -462,7 +462,7 @@ body{
     gap: .625rem;
     padding: .625rem;
 
-    border: outset #F6F3EA;
+    border: outset var(--color-beige);
 
     .Copy-h2{
 
@@ -477,13 +477,13 @@ body{
         gap: .625rem;
         padding: .625rem;
 
-        font-family: var(--main-titles);
-        color: var(--main-titles-color);
-        font-size: var(--main-titles-size);
+        font-family: var(--titles);
+        color: var(--color-dark-blue);
+        font-size: var(--titles-size);
 
         .Copy-subtitle{
 
-            background-color: #FFDD57;
+            background-color: var(--color-yellow);
             padding: .625rem
         }
     }
@@ -504,7 +504,7 @@ body{
 
             width: 70%;
             min-height: 10vh;
-            border: .0625rem solid #0B1320;
+            border: .0625rem solid var(--color-dark-blue);
 
             display: flex;
             flex-flow: column nowrap;
@@ -517,15 +517,15 @@ body{
 
             .Project-subtitle{
 
-                font-family: var(--project-titles);
+                font-family: var(--titles);
                 font-size: var(--project-titles-size);
-                color: var(--project-titles-color);
+                color: var(--color-dark-blue);
             }
 
             .Project-description{
 
                 font-family: var(--descriptions);
-                color: var(--description-color);
+                color: var(--color-dark-blue);
                 font-size: var(--description-size);
 
             }
@@ -539,21 +539,21 @@ body{
             .Project-button{
                 
                 width: 100%;
-                border: .0625rem solid #0B1320;
+                border: .0625rem solid var(--color-dark-blue);
                 
                 padding: .625rem;
                 margin-top: 1.25rem;
                 text-align: center;
 
                 font-family: var(--descriptions);
-                color: var(--description-color);
+                color: var(--color-dark-blue);
                 font-size: var(--description-size);
             }
 
             .Project-button:hover{
 
-                background-color: #3A506B;
-                color: #F6F3EA;
+                background-color: var(--color-light-blue);
+                color: var(--color-beige);
             }
         }
     }
@@ -572,7 +572,7 @@ body{
     gap: .625rem;
     padding: .625rem;
 
-    border: outset #F6F3EA;
+    border: outset var(--color-beige);
 
     .Web-h2{
 
@@ -586,9 +586,9 @@ body{
         gap: .3125rem;
         padding: .625rem;
 
-        font-family: var(--main-titles);
-        color: var(--main-titles-color);
-        font-size: var(--main-titles-size);
+        font-family: var(--titles);
+        color: var(--color-dark-blue);
+        font-size: var(--titles-size);
 
     }
 
@@ -602,7 +602,7 @@ body{
         padding: .625rem;
 
         font-family: var(--descriptions);
-        color: var(--description-color);
+        color: var(--color-dark-blue);
         font-size: var(--description-size);
 
         .Web-text{
@@ -614,22 +614,22 @@ body{
         .Web-button{
 
             width: 50%;
-            border: .0625rem solid #0B1320;
+            border: .0625rem solid var(--color-dark-blue);
                 
             padding: .625rem;
             margin-top: 1.25rem;
             text-align: center;
 
             font-family: var(--descriptions);
-            color: var(--description-color);
+            color: var(--color-dark-blue);
             font-size: var(--description-size);
 
         }
 
         .Web-button:hover{
 
-            background-color: #3A506B;
-            color: #F6F3EA;
+            background-color: var(--color-light-blue);
+            color: var(--color-beige);
 
         }
 
@@ -641,7 +641,6 @@ body{
         min-height: 10vh;
 
         margin-right: 3.75rem;
-        background-color: aquamarine;
     }
 
     
@@ -679,15 +678,15 @@ body{
             justify-content: center;
             align-items: center;
 
-            font-family: var(--main-titles);
-            color: var(--main-titles-color);
-            font-size: var(--main-titles-size);
+            font-family: var(--titles);
+            color: var(--color-dark-blue);
+            font-size: var(--titles-size);
 
             .Footer-subtitle{
 
             padding: .625rem;
 
-            background-color: #FFDD57;
+            background-color: var(--color-yellow);
             }
         }
 
@@ -699,7 +698,7 @@ body{
         padding: .625rem;
 
         font-family: var(--descriptions);
-        color: var(--description-color);
+        color: var(--color-dark-blue);
         font-size: 1.25rem;
         }
 
@@ -719,22 +718,22 @@ body{
         .Socials-button{
 
             width: 100%;
-            border: .0625rem solid #0B1320;
+            border: .0625rem solid var(--color-dark-blue);
                 
             padding: .625rem;
             margin-top: 1.25rem;
             text-align: center;
 
             font-family: var(--descriptions);
-            color: var(--description-color);
+            color: var(--color-dark-blue);
             font-size: var(--description-size);
 
         }
 
         .Socials-button:hover{
 
-            background-color: #3A506B;
-            color: #F6F3EA;
+            background-color: var(--color-light-blue);
+            color: var(--color-beige);
 
         }
     }
