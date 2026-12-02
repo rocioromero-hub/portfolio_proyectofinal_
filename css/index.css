@@ -78,7 +78,7 @@ body{
     width: 100%;
     min-height: 70vh;
 
-    background-image: url(../assets/Imagen-de-portada.webp);
+    background-image: url(../assets/portfolio-cover.webp);
 
 }
 
@@ -102,7 +102,7 @@ body{
     }
 }
 
-@media (max-width: 360px){
+@media (max-width: 480px){
 
     .Cover{
         
@@ -113,9 +113,6 @@ body{
 }
 
 .Header{
-
-    width: 100%;
-    min-height: 40vh;
     
     display: flex;
     flex-flow: column nowrap;
@@ -128,8 +125,6 @@ body{
     border: outset var(--color-beige);
 
     .Header-h1{
-
-        width: 100%;
         
         display: flex;
         flex-flow: column wrap;
@@ -162,7 +157,7 @@ body{
         }
     }
 
-    @media (max-width: 360px) {
+    @media (max-width: 480px) {
         .Header-h1{
             font-size: 2rem;
         }
@@ -171,7 +166,8 @@ body{
 
     .Header-description{
 
-        width: 600px;
+        width: 100%;
+        max-width: 800px;
         padding: .625rem;
 
         font-family: var(--descriptions);
@@ -179,39 +175,21 @@ body{
         font-size: var(--description-size);
     }
 
-    @media (max-width: 1024px) {
-        .Header-description{
-            width: 500px;
-        }
-    }
-
-    @media (max-width: 768px) {
-        .Header-description{
-            width: 400px;
-        }
-    }
-
-    @media (max-width: 360px) {
-        .Header-description{
-            width: 200px;
-        }
-    }
-
     .Category{
 
-        min-height: 3vh;
         padding: .625rem;
 
         .Category-intro {
 
         display: flex;
-        flex-flow: row nowrap;
+        flex-flow: row wrap;
         justify-content: start;
         align-items: center;
 
         gap: 1.25rem;
         
         .Category-button{
+
             padding: .625rem;
 
             border: .0625rem solid var(--color-dark-blue);
@@ -237,16 +215,8 @@ body{
 
 .About{
 
-    width: 100%;
-    min-height: 40vh;
-
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: center;
-    align-items: start;
-
-    gap: .625rem;
-    padding: .625rem;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
 
     border: outset var(--color-beige);
 
@@ -265,17 +235,33 @@ body{
         font-size: var(--titles-size);
 
         .About-subtitle{
-
             background-color: var(--color-yellow);
-
             padding: .625rem;
         }
     }
 
-    .About-description{
+    @media (max-width: 1024px) {
+        .About-h2{
+            font-size: 5rem;
+        }
+        
+    }
 
-        width: 80%;
-        min-height: 5vh;
+    @media (max-width: 768px) {
+
+        .About-h2{
+            font-size: 3.125rem;
+        }
+
+    }
+
+    @media (max-width: 480px) {
+        .About-h2{
+            font-size: 2rem;
+        }
+    }
+
+    .About-description{
 
         display: flex;
         flex-flow: column nowrap;
@@ -287,8 +273,8 @@ body{
 
         .Description-p{
 
-            width: 55%;
-            min-height: 3vh;
+            width: 100%;
+            max-width: 500px;
 
             padding: .625rem;
 
@@ -300,9 +286,6 @@ body{
 
     .About-tools{
 
-        width: 100%;
-        min-height: 20vh;
-
         display: grid;
         grid-template-columns: repeat(4,1fr);
 
@@ -311,6 +294,7 @@ body{
         .Tool{
 
             width: 75%;
+
             border: .0625rem solid var(--color-dark-blue);
             gap: .3125rem;
             padding: .625rem;
@@ -334,9 +318,18 @@ body{
 
     .About-img{
 
-        width: 30%;
-        min-height: 75vh;
+        max-width: 600px;
+        margin-left: auto;
+
     }
+
+    @media (max-width: 1315px) {
+        .About-img{
+            display: none;
+        }
+    }
+
+    
 }
 
 .Design{
@@ -423,7 +416,7 @@ body{
             .Project{
 
                 width: 100%;
-                min-height: 30vh;
+                object-fit: cover;
             }
 
             .Project-button{
@@ -533,7 +526,7 @@ body{
             .Project{
 
                 width: 100%;
-                min-height: 30vh;
+                object-fit: cover;
             }
 
             .Project-button{
@@ -638,7 +631,7 @@ body{
     .Web-img{
 
         width: 40%;
-        min-height: 10vh;
+        object-fit: cover;
 
         margin-right: 3.75rem;
     }
