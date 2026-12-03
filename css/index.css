@@ -331,7 +331,7 @@ body{
     @media (max-width: 480px) {
 
         .About-tools{
-            grid-template-columns: repeat(1,2fr);
+            grid-template-columns: repeat(1,1fr);
             gap: .625rem;
         }
     }
@@ -673,6 +673,22 @@ body{
         }
     }
 
+    @media (max-width: 768px) {
+        .Web-h2{
+
+            font-size: 3.125rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .Web-h2{
+
+            font-size: 2rem;
+        }
+    }
+
+    
+
     .Web-description{
 
         display: flex;
@@ -688,7 +704,7 @@ body{
 
         .Web-text{
 
-        width: 45%;
+        width: 50%;
         max-width: 800px;
 
         }
@@ -707,8 +723,20 @@ body{
             font-size: var(--description-size);
 
         }
-        
-        
+
+        @media (max-width: 1315px) {
+                
+            .Web-button{
+                width: 100%
+            }
+        }
+
+        @media (max-width: 480px) {
+                
+            .Web-button{
+                width: 100%
+            }
+        }
 
         .Web-button:hover{
 
@@ -720,6 +748,7 @@ body{
     }
 
     @media (max-width: 1315px) {
+
         .Web-description{
 
             text-align: center;
@@ -730,7 +759,7 @@ body{
     .Web-img{
 
         max-width: 900px;
-        margin-top: 50px;
+        margin: auto;
         
     }
 
@@ -743,10 +772,19 @@ body{
     
 }
 
-.Footer{
+@media (max-width: 1315px) {
 
-    width: 100%;
-    min-height: 40vh;
+    .Web{
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+}
+
+.Footer{
 
     display: flex;
     flex-flow: column nowrap;
@@ -765,8 +803,7 @@ body{
     
         .Footer-h2{
 
-            width: 100%;
-
+        
             gap: .625rem;
             padding: .625rem;
 
@@ -787,11 +824,34 @@ body{
             }
         }
 
+        @media (max-width: 1024px) {
+
+            .Footer-h2{
+            font-size: 5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+         .Footer-h2{
+            font-size: 3.125rem;
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+         .Footer-h2{
+            font-size: 2rem;
+            }
+        }
+
         .Footer-text{
 
         text-align: center;
 
         width: 40%;
+        max-width: 1000px;
         padding: .625rem;
 
         font-family: var(--descriptions);
@@ -814,7 +874,6 @@ body{
 
         .Socials-button{
 
-            width: 100%;
             border: .0625rem solid var(--color-dark-blue);
                 
             padding: .625rem;
