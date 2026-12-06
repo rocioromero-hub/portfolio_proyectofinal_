@@ -349,7 +349,6 @@ body{
         }
     }
 
-    
 }
 
 .Design{
@@ -441,7 +440,6 @@ body{
 
             .Project-description{
 
-                width: 80%;
                 text-align: center;
 
                 font-family: var(--descriptions);
@@ -687,8 +685,6 @@ body{
         }
     }
 
-    
-
     .Web-description{
 
         display: flex;
@@ -704,9 +700,14 @@ body{
 
         .Web-text{
 
-        width: 50%;
-        max-width: 800px;
+            width: 50%;
 
+        }
+
+        @media (max-width: 480px) {
+            .Web-text{
+                width: 90%;
+            }
         }
 
         .Web-button{
@@ -851,12 +852,17 @@ body{
         text-align: center;
 
         width: 40%;
-        max-width: 1000px;
         padding: .625rem;
 
         font-family: var(--descriptions);
         color: var(--color-dark-blue);
         font-size: 1.25rem;
+        }
+
+        @media (max-width: 480px){
+            .Footer-text{
+                width: 80%;
+            }
         }
 
 
