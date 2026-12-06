@@ -57,7 +57,7 @@ portfolio/
 ## 🎯 Objetivos de diseño
 
 - Crear una identidad visual personal.
-- Recopilar mis proyectos pode forma accesible y sencilla.
+- Recopilar mis proyectos de forma accesible y sencilla.
 - Facilitar la navegación mediante enlaces internos.
 - Aplicar conocimientos de HTML, CSS y Java en un proyecto práctico.
 
