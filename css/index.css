@@ -903,29 +903,36 @@ body{
         
 }
 
-.Button-up {
+.Back-Up{
 
-    width: 5.5rem;
+    width: 4rem;
+    height: 4rem;
+    border: 0.0625rem solid var(--color-beige);
+    border-radius: 100%;
     background-color: var(--color-light-blue);
 
-    border: var(--color-beige);
-    border-radius: 100%;
+    font-family: var(--descriptions);
+    color: var(--color-beige);
+    font-size: 3rem;
     text-align: center;
-    padding: 1.25rem;
-    margin: .625rem;
 
     position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
     visibility: hidden;
-    right: .625rem;
-    bottom: .625rem;
+}
 
-    .Button-symbol{
-        color: var(--color-beige);
-        font-family: var(--descriptions);
-        font-size: 2rem;
+@media (max-width: 480px) {
+
+    .Back-Up{
+        width: 3.5rem;
+        height: 3.5rem;
+        visibility: visible;
     }
 }
 
-.Button-up.isActive{
+.Back-Up.IsActive{
+
     visibility: visible;
 }
+

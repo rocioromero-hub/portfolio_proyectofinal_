@@ -1,12 +1,17 @@
-const buttonup = document.querySelector (`.Button-up`)
-console.log (buttonup)
+const BackUp = document.querySelector (`.Back-Up`)
+console.log (BackUp)
 
-window.addEventListener ("scroll", () =>{
-   if (scrollY = 300) {
-    buttonup.classList.add (`isActive`)
-   }
+window.addEventListener("scroll", () => {
 
-   else{
-    buttonup.classList.remove (`isActive`)
-   }
-})
+    if (window.scrollY > 1500) {
+
+        BackUp.classList.add("IsActive");
+
+    } 
+    
+    else {
+
+        BackUp.classList.remove("IsActive");
+    }    
+
+})   
