@@ -430,6 +430,18 @@ body{
 
             gap: .625rem;
             padding: .625rem;
+            overflow: hidden;
+
+            .Project{
+
+                filter: grayscale(100%);
+            }
+
+            .Project.isActive{
+
+                filter: grayscale(0%);
+                transition: all .5s ease;
+            }
 
             .Project-subtitle{
                 
@@ -572,6 +584,17 @@ body{
 
             gap: .625rem;
             padding: .625rem;
+
+             .Project{
+
+                filter: grayscale(100%);
+            }
+
+            .Project.isActive{
+
+                filter: grayscale(0%);
+                transition: all .5s ease;
+            }
     
             .Project-subtitle{
 

@@ -14,4 +14,23 @@ window.addEventListener("scroll", () => {
         BackUp.classList.remove("IsActive");
     }    
 
-})   
+})
+
+const ImgColor = document.querySelectorAll (`.Project`)
+console.log (ImgColor)
+
+ImgColor.forEach ((_, i) =>{
+
+    ImgColor[i].addEventListener (`mouseout`, () =>{
+        ImgColor[i].classList.remove (`isActive`)
+    })
+
+})
+
+ImgColor.forEach ((_, i) =>{
+
+    ImgColor[i].addEventListener (`mouseover`, () =>{
+        ImgColor[i].classList.add (`isActive`)
+    })
+
+})
