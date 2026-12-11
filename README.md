@@ -18,6 +18,7 @@ El proyecto está desarrollado utilizando:
 
 - **HTML5:** estructura y organización del contenido.
 - **CSS3:** diseño visual, estilos, distribución de elementos y adaptación responsive.
+- **JavaScript**: incorporación de interactividad y efectos dinámicos en los elementos de la página.
 - **Google Fonts:** integración de tipografías personalizadas.
 
 Otras herramientas utilizadas en mi trabajo creativo:
@@ -29,29 +30,34 @@ Otras herramientas utilizadas en mi trabajo creativo:
 ## 📂 Estructura del proyecto
 
 ```text
+## 📂 Estructura del proyecto
+
+```text
 portfolio/
 │
 ├── index.html
+├── README.md
 │
 ├── css/
 │   └── index.css
 │
-├── assets/
-│   ├── portfolio-cover.webp
-│   ├── rocio-romero-profile.webp
-│   ├── brandstocker-logo.webp
-│   ├── podcast-days-logo.webp
-│   ├── bloody-logo.webp
-│   ├── pandora-logo.webp
-│   ├── mockup-novelas.webp
-│   ├── bitacora-preview.webp
-│   ├── icon-web.png
-│   ├── icon-adobe.png
-│   ├── icon-copy.png
-│   ├── icon-ia.png
-│   └── favicon.webp
+├── js/
+│   └── index.js
 │
-└── README.md
+└── assets/
+    ├── portfolio-cover.webp
+    ├── rocio-romero-profile.webp
+    ├── brandstocker-logo.webp
+    ├── podcast-days-logo.webp
+    ├── bloody-logo.webp
+    ├── pandora-logo.webp
+    ├── mockup-novelas.webp
+    ├── bitacora-preview.webp
+    ├── icon-web.png
+    ├── icon-adobe.png
+    ├── icon-copy.png
+    ├── icon-ia.png
+    └── favicon.webp
 ```
 
 ## 🎯 Objetivos de diseño
