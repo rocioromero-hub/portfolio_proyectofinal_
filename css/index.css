@@ -585,7 +585,7 @@ body{
             gap: .625rem;
             padding: .625rem;
 
-             .Project{
+            .Project{
 
                 filter: grayscale(100%);
             }
