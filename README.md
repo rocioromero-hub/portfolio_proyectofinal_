@@ -35,7 +35,7 @@ El sitio es una aplicación web estática desarrollada con HTML, CSS y JavaScrip
 
 Herramientas de trabajo relacionadas:
 
-- Adobe SuitE
+- Adobe Suite
 - Visual Studio Code
 - Herramientas de inteligencia artificial
 
