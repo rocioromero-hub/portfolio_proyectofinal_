@@ -34,3 +34,24 @@ ImgColor.forEach ((_, i) =>{
     })
 
 })
+
+let cursor = document.querySelector(".About-cursor");
+
+let x = 0;
+let y = 0;
+
+setInterval(() => {
+
+    if (x == 0) {
+        x = 200;
+        y = 500;
+    } 
+    else {
+        x = 0;
+        y = 0;
+    }
+
+    cursor.style.right = x + "px";
+    cursor.style.bottom = y + "px";
+
+}, 1000)

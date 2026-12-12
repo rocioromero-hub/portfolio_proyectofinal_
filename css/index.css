@@ -19,8 +19,8 @@
     /*Tamaños*/
     
     --titles-size: 5.625rem;
-    --description-size: 1rem;
-    --project-titles-size: 1.1875rem;
+    --description-size: 1.25rem;
+    --project-titles-size: 1.4375rem;
 }
 *{
     margin:0;
@@ -167,7 +167,7 @@ body{
     .Header-description{
 
         width: 100%;
-        max-width: 800px;
+        max-width: 50rem;
         padding: .625rem;
 
         font-family: var(--descriptions);
@@ -194,7 +194,6 @@ body{
 
             border: .0625rem solid var(--color-dark-blue);
 
-            border-radius: 2.5rem;
             text-align: center;
 
             font-family: var(--descriptions);
@@ -204,6 +203,9 @@ body{
         }
 
         .Category-button:hover{
+
+            border-radius: 2.5rem;
+            transition: all .4s ease;
 
             background-color: var(--color-light-blue);
             color: var(--color-beige);
@@ -235,6 +237,7 @@ body{
         font-size: var(--titles-size);
 
         .About-subtitle{
+
             background-color: var(--color-yellow);
             padding: .625rem;
         }
@@ -274,7 +277,7 @@ body{
         .Description-p{
 
             width: 100%;
-            max-width: 500px;
+            max-width: 50.625rem;
 
             padding: .625rem;
 
@@ -338,8 +341,18 @@ body{
 
     .About-img{
 
-        max-width: 600px;
+        max-width: 37.5rem;
         margin-left: auto;
+
+        position: relative;
+
+        .About-cursor{
+
+            width: 3.125rem;
+
+            position: absolute;
+            transition: all .3s ease;
+        }
 
     }
 
@@ -434,7 +447,7 @@ body{
 
             .Project{
 
-                filter: grayscale(100%);
+                filter: grayscale(70%);
             }
 
             .Project.isActive{
@@ -451,6 +464,8 @@ body{
             }
 
             .Project-description{
+
+                max-width: 31.25rem;
 
                 text-align: center;
 
@@ -474,6 +489,9 @@ body{
             }
 
             .Project-button:hover{
+
+                border-radius: 2.5rem;
+                transition: all .4s ease;
                     
                 background-color: var(--color-light-blue);
                 color: var(--color-beige);
@@ -587,7 +605,7 @@ body{
 
             .Project{
 
-                filter: grayscale(100%);
+                filter: grayscale(70%);
             }
 
             .Project.isActive{
@@ -604,7 +622,8 @@ body{
             }
 
             .Project-description{
-                
+
+                max-width: 490px;
                 text-align: center;
 
                 font-family: var(--descriptions);
@@ -628,6 +647,9 @@ body{
             }
 
             .Project-button:hover{
+
+                border-radius: 2.5rem;
+                transition: all .4s ease;
 
                 background-color: var(--color-light-blue);
                 color: var(--color-beige);
@@ -748,6 +770,16 @@ body{
 
         }
 
+        .Web-button:hover{
+
+            border-radius: 2.5rem;
+            transition: all .4s ease;
+
+            background-color: var(--color-light-blue);
+            color: var(--color-beige);
+
+        }
+
         @media (max-width: 1315px) {
                 
             .Web-button{
@@ -782,7 +814,7 @@ body{
 
     .Web-img{
 
-        max-width: 900px;
+        max-width: 43.75rem;
         margin: auto;
         
     }
@@ -827,7 +859,6 @@ body{
     
         .Footer-h2{
 
-        
             gap: .625rem;
             padding: .625rem;
 
@@ -842,9 +873,9 @@ body{
 
             .Footer-subtitle{
 
-            padding: .625rem;
+                padding: .625rem;
 
-            background-color: var(--color-yellow);
+                background-color: var(--color-yellow);
             }
         }
 
@@ -857,29 +888,29 @@ body{
 
         @media (max-width: 768px) {
 
-         .Footer-h2{
-            font-size: 3.125rem;
+            .Footer-h2{
+                font-size: 3.125rem;
             }
 
         }
 
         @media (max-width: 480px) {
 
-         .Footer-h2{
-            font-size: 2rem;
+            .Footer-h2{
+                font-size: 2rem;
             }
         }
 
         .Footer-text{
 
-        text-align: center;
+            text-align: center;
 
-        width: 40%;
-        padding: .625rem;
+            width: 40%;
+            padding: .625rem;
 
-        font-family: var(--descriptions);
-        color: var(--color-dark-blue);
-        font-size: 1.25rem;
+            font-family: var(--descriptions);
+            color: var(--color-dark-blue);
+            font-size: var(--description-size);
         }
 
         @media (max-width: 480px){
@@ -916,6 +947,9 @@ body{
         }
 
         .Socials-button:hover{
+
+            border-radius: 2.5rem;
+            transition: all .4s ease;
 
             background-color: var(--color-light-blue);
             color: var(--color-beige);
