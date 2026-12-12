@@ -1,74 +1,74 @@
-# portfolio_proyectofinal_
-# 🎨 Portfolio Creativo – Rocío Romero
+# Portfolio creativo - Rocío Romero
 
-Portfolio creativo donde recopilo algunos de mis proyectos laborales y personales y muestro mis habilidades de diseño y redacción.
+Portfolio personal de **Rocío Romero**, diseñadora gráfica, copywriter y community manager. El sitio reúne proyectos profesionales y personales relacionados con el diseño gráfico, la redacción creativa y el diseño web.
 
-## ✨ Sobre el proyecto
+🔗 **Versión publicada:** https://rocioromero-hub.github.io/portfolio_proyectofinal_/
 
-A través de una navegación minimalista, se pueden descubrir mis diferentes áreas de especialización:
+## Contenido
 
-- **Sobre mí:** presentación personal, experiencia y herramientas de trabajo.
-- **Diseño gráfico:** creatividades para redes sociales y proyectos propios
-- **Copywriting:** redacción de copies, artículos y proyectos de escritura creativa.
-- **Diseño web:** presentación del proyecto de desarrollo web, *La Bitácora Friki*.
+- [Sobre el proyecto](#sobre-el-proyecto)
+- [Secciones](#secciones)
+- [Tecnologías](#tecnologías)
+- [Estructura](#estructura)
+- [Contacto](#contacto)
 
-## 🛠️ Herramientas
+## Sobre el proyecto
 
-El proyecto está desarrollado utilizando:
+El portfolio presenta una navegación sencilla a través de las principales áreas de especialización de Rocío Romero. Su diseño combina una identidad visual propia, contenidos accesibles y enlaces a trabajos publicados en plataformas externas.
 
-- **HTML5:** estructura y organización del contenido.
-- **JavaScript**: incorporación de interactividad y efectos dinámicos en los elementos de la página.
-- **CSS3:** diseño visual, estilos, distribución de elementos y adaptación responsive.
-- **Google Fonts:** integración de tipografías personalizadas.
+El sitio es una aplicación web estática desarrollada con HTML, CSS y JavaScript.
 
-Otras herramientas utilizadas en mi trabajo creativo:
+## Secciones
 
-- Adobe Illustrator.
-- Visual Studio Code.
-- Herramientas de inteligencia artificial.
+- **Sobre mí:** presentación profesional, experiencia y herramientas utilizadas.
+- **Diseño gráfico:** proyectos de diseño para redes sociales, cartelería, packaging, portadas y maquetación.
+- **Copywriting:** artículos, copies para redes sociales y proyectos de escritura creativa.
+- **Diseño web:** presentación del proyecto web *La Bitácora Friki*.
 
-## 📂 Estructura del proyecto
+## Tecnologías
+
+- **HTML5:** estructura semántica y navegación interna.
+- **CSS3:** identidad visual, estilos y diseño adaptable.
+- **JavaScript:** efectos visuales e interactividad.
+- **Google Fonts:** tipografías Didact Gothic y Climate Crisis.
+- **GitHub Pages:** publicación del sitio.
+
+Herramientas de trabajo relacionadas:
+
+- Adobe SuitE
+- Visual Studio Code
+- Herramientas de inteligencia artificial
+
+## Estructura
 
 ```text
-## 📂 Estructura del proyecto
-
-```text
-portfolio/
-│
-├── index.html
-├── README.md
-│
+portfolio_proyectofinal_/
+├── assets/
+│   ├── afinet-design.webp
+│   ├── autopublicacion-copy.webp
+│   ├── bitacora-friki-mockup.webp
+│   ├── booklet-retro-design.webp
+│   ├── brandstocker-copy.webp
+│   ├── brandstocker-design.webp
+│   ├── cursor-about.svg
+│   ├── favicon.webp
+│   ├── icon-adobe.png
+│   ├── icon-copy.png
+│   ├── icon-ia.png
+│   ├── icon-web.png
+│   ├── portfolio-cover.webp
+│   ├── projects-design.webp
+│   ├── rocio-romero-profile.webp
+│   └── writeress-copy.webp
 ├── css/
 │   └── index.css
-│
 ├── js/
 │   └── index.js
-│
-└── assets/
-    ├── portfolio-cover.webp
-    ├── rocio-romero-profile.webp
-    ├── brandstocker-logo.webp
-    ├── podcast-days-logo.webp
-    ├── bloody-logo.webp
-    ├── pandora-logo.webp
-    ├── mockup-novelas.webp
-    ├── bitacora-preview.webp
-    ├── icon-web.png
-    ├── icon-adobe.png
-    ├── icon-copy.png
-    ├── icon-ia.png
-    └── favicon.webp
+├── index.html
+└── README.md
 ```
 
-## 🎯 Objetivos de diseño
+## Contacto
 
-- Crear una identidad visual personal.
-- Recopilar mis proyectos de forma accesible y sencilla.
-- Facilitar la navegación mediante enlaces internos.
-- Aplicar conocimientos de HTML, CSS y Java en un proyecto práctico.
-
-## 🚀 Visualización
-
-El portfolio está publicado mediante **GitHub Pages**.
-
-[Ver portfolio online](https://rocioromero-hub.github.io/portfolio_proyectofinal_/)
+- [LinkedIn](https://www.linkedin.com/in/rocioromerogarciacreative/)
+- [Behance](https://www.behance.net/rocoromero1)
