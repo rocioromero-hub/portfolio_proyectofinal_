@@ -76,7 +76,6 @@ body{
 .Cover{
 
     width: 100%;
-    min-height: 70vh;
 
     background-image: url(../assets/portfolio-cover.webp);
 
@@ -212,6 +211,17 @@ body{
         }
         
         }
+
+        @media (max-width: 480px) {
+
+            .Category-intro{
+
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+            
+        }
     }
 }
 
@@ -320,6 +330,17 @@ body{
                 text-align: center;
             }
         }
+    }
+
+    @media (max-width: 1024px) {
+
+        .About-tools{
+
+            grid-template-columns: repeat(2,1fr);
+            gap: .625rem;
+
+        }
+        
     }
 
     @media (max-width: 768px) {
@@ -457,6 +478,8 @@ body{
             }
 
             .Project-subtitle{
+
+                text-align: center;
                 
                 font-family: var(--titles);
                 font-size: var(--project-titles-size);
@@ -660,6 +683,7 @@ body{
     @media (max-width: 1024px) {
 
         .Project-container{
+            margin: auto;
             grid-template-columns: repeat(1,1fr);
         }
         
