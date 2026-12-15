@@ -70,13 +70,13 @@ button , label{
 }
 
 body{
+
     background-color: var(--color-beige);
 }
 
 .Cover{
 
     width: 100%;
-
     background-image: url(../assets/portfolio-cover.webp);
 
 }
@@ -112,11 +112,14 @@ body{
 }
 
 .Header{
+
+    max-width: 1400px;
+    margin: 0 auto;
     
     display: flex;
     flex-flow: column nowrap;
-    justify-content: start;
-    align-items: start;
+    justify-content: center;
+    align-items: center;
 
     gap: 1.25rem;
     padding: .625rem;
@@ -125,8 +128,8 @@ body{
         
         display: flex;
         flex-flow: column wrap;
-        justify-content: start;
-        align-items: start;
+        justify-content: center;
+        align-items: center;
         gap: .625rem;
         padding: .625rem;
 
@@ -141,16 +144,10 @@ body{
 
     }
 
-    @media (max-width: 2060px) {
+    @media (max-width: 1025px) {
         .Header-h1{
-            align-items: center;
-
-        }
-        
-    }
-
-    @media (max-width: 1024px) {
-        .Header-h1{
+             
+            justify-content: start;
             align-items: start;
             font-size: 5rem;
         }
@@ -159,12 +156,16 @@ body{
 
     @media (max-width: 768px) {
         .Header-h1{
+            justify-content: start;
+            align-items: start;
             font-size: 3.125rem;
         }
     }
 
     @media (max-width: 480px) {
         .Header-h1{
+            justify-content: start;
+            align-items: start;
             font-size: 2rem;
         }
     }
@@ -175,9 +176,34 @@ body{
         max-width: 50rem;
         padding: .625rem;
 
+        text-align: center;
+
         font-family: var(--descriptions);
         color: var(--color-dark-blue);
         font-size: var(--description-size);
+    }
+
+    @media (max-width: 1025px) {
+        .Header-description{
+             
+            text-align: left;
+        }
+        
+    }
+
+    @media (max-width: 768px) {
+        .Header-description{
+
+           text-align: left;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .Header-description{
+
+            font-size: 1.10rem;
+            text-align: left;
+        }
     }
 
     .Category{
@@ -205,18 +231,20 @@ body{
             color: var(--color-dark-blue);
             font-size: var(--description-size);
 
+            transition: all .4s ease;
+
         }
 
         .Category-button:hover{
 
             border-radius: 2.5rem;
-            transition: all .4s ease;
 
             background-color: var(--color-light-blue);
             color: var(--color-beige);
         }
         
-        }
+
+        }   
 
         @media (max-width: 480px) {
 
@@ -231,23 +259,18 @@ body{
     }
 }
 
-@media (max-width: 2060px) {
-    .Header{
-        justify-content: center;
-        align-items: center;
-    }
-        
-}
+@media (max-width: 1025px) {
 
-@media (max-width: 1024px) {
     .Header{
-        justify-content: start;
-        align-items: start;
+    justify-content: start;
+    align-items: start;
     }
 }
-
 
 .About{
+
+    max-width: 1400px;
+    margin: 0 auto;
 
     display: grid;
     grid-template-columns: repeat(2,1fr);
@@ -315,18 +338,23 @@ body{
             color: var(--color-dark-blue);
             font-size: var(--description-size);
         }
+
+        @media (max-width: 480px) {
+        .Description-p{
+            font-size: 1rem;
+        }
+    }
     }
 
     .About-tools{
 
         display: grid;
         grid-template-columns: repeat(4,1fr);
+        gap: 1.25rem;
 
         padding: .625rem;
 
         .Tool{
-
-            width: 75%;
             
             border: .0625rem solid var(--color-dark-blue);
             gap: .3125rem;
@@ -352,25 +380,13 @@ body{
         }
     }
 
-    @media (max-width: 1024px) {
-
-        .About-tools{
-
-            grid-template-columns: repeat(2,1fr);
-            gap: .625rem;
-
-        }
-        
-    }
-
-    @media (max-width: 768px) {
+    @media (max-width: 760px) {
 
         .About-tools{
             grid-template-columns: repeat(2,1fr);
             gap: .625rem;
         }
     }
-
 
     @media (max-width: 480px) {
 
@@ -395,27 +411,37 @@ body{
             transition: all .3s ease;
         }
 
-        @media (max-width: 1024px){
+        @media (max-width: 1305px) {
+        .About-cursor{
 
-            .About-cursor{
-
-                display:  none;
-            }
+            display: none;
+            
         }
-
+    }
     }
 
-    @media (max-width: 1310px) {
+    @media (max-width: 1305px) {
+        .About-img{
 
+            margin: auto;
+            
+        }
+    }
+
+    @media (max-width: 1025px) {
         .About-img{
 
             display: none;
+            
         }
     }
 
 }
 
 .Design{
+
+    max-width: 1400px;
+    margin: 0 auto;
 
     display: flex;
     flex-flow: column nowrap;
@@ -477,6 +503,7 @@ body{
         display: grid;
         grid-template-columns: repeat(4,1fr);
         align-items: center;
+
         
         gap: .625rem;
         padding: .625rem;
@@ -537,21 +564,21 @@ body{
                 font-family: var(--descriptions);
                 color: var(--color-dark-blue);
                 font-size: var(--description-size);
+
+                transition: all .4s ease;
             }
 
             .Project-button:hover{
 
                 border-radius: 2.5rem;
-                transition: all .4s ease;
                     
                 background-color: var(--color-light-blue);
                 color: var(--color-beige);
             }
         }
-
     }
 
-    @media (max-width: 1312px) {
+    @media (max-width: 1024px) {
 
         .Project-container{
             grid-template-columns: repeat(2,1fr);
@@ -576,6 +603,9 @@ body{
 }
 
 .Copy{
+
+    max-width: 1400px;
+    margin: 0 auto;
 
     display: flex;
     flex-flow: column nowrap;
@@ -694,12 +724,13 @@ body{
                 font-family: var(--descriptions);
                 color: var(--color-dark-blue);
                 font-size: var(--description-size);
+
+                transition: all .4s ease;
             }
 
             .Project-button:hover{
 
                 border-radius: 2.5rem;
-                transition: all .4s ease;
 
                 background-color: var(--color-light-blue);
                 color: var(--color-beige);
@@ -733,6 +764,9 @@ body{
 }
 
 .Web{
+
+    max-width: 1400px;
+    margin: 0 auto;
 
     width: 100%;
 
@@ -817,12 +851,13 @@ body{
             color: var(--color-dark-blue);
             font-size: var(--description-size);
 
+            transition: all .4s ease;
+
         }
 
         .Web-button:hover{
 
             border-radius: 2.5rem;
-            transition: all .4s ease;
 
             background-color: var(--color-light-blue);
             color: var(--color-beige);
@@ -841,13 +876,6 @@ body{
             .Web-button{
                 width: 100%
             }
-        }
-
-        .Web-button:hover{
-
-            background-color: var(--color-light-blue);
-            color: var(--color-beige);
-
         }
 
     }
@@ -890,6 +918,9 @@ body{
 }
 
 .Footer{
+
+    max-width: 1400px;
+    margin: 0 auto;
 
     display: flex;
     flex-flow: column nowrap;
@@ -993,12 +1024,13 @@ body{
             color: var(--color-dark-blue);
             font-size: var(--description-size);
 
+            transition: all .4s ease;
+
         }
 
         .Socials-button:hover{
 
             border-radius: 2.5rem;
-            transition: all .4s ease;
 
             background-color: var(--color-light-blue);
             color: var(--color-beige);
@@ -1020,7 +1052,6 @@ body{
     font-family: var(--descriptions);
     color: var(--color-beige);
     font-size: 3rem;
-    padding: .1875rem;
     text-align: center;
 
     position: fixed;
@@ -1032,9 +1063,8 @@ body{
 @media (max-width: 480px) {
 
     .Back-Up{
-
         width: 3.5rem;
-        height: 3.7rem;
+        height: 3.5rem;
         visibility: visible;
     }
 }
@@ -1043,4 +1073,3 @@ body{
 
     visibility: visible;
 }
-
