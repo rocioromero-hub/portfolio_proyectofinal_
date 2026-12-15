@@ -141,7 +141,7 @@ body{
 
     }
 
-    @media (max-width: 2010px) {
+    @media (max-width: 2060px) {
         .Header-h1{
             align-items: center;
 
@@ -231,7 +231,7 @@ body{
     }
 }
 
-@media (max-width: 2010px) {
+@media (max-width: 2060px) {
     .Header{
         justify-content: center;
         align-items: center;
