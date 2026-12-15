@@ -54,7 +54,7 @@ setInterval(() => {
         y = 715;
     } 
 
-    // Cuando llegan a 200 y 500, vuelven a su origen (0)
+    // Cuando llegan a 515 y 715, vuelven a su origen (0)
 
     else {
         x = 0;

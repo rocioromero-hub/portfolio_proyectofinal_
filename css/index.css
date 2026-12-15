@@ -115,13 +115,11 @@ body{
     
     display: flex;
     flex-flow: column nowrap;
-    justify-content: center;
+    justify-content: start;
     align-items: start;
 
     gap: 1.25rem;
     padding: .625rem;
-
-    border: outset var(--color-beige);
 
     .Header-h1{
         
@@ -143,8 +141,17 @@ body{
 
     }
 
+    @media (max-width: 2010px) {
+        .Header-h1{
+            align-items: center;
+
+        }
+        
+    }
+
     @media (max-width: 1024px) {
         .Header-h1{
+            align-items: start;
             font-size: 5rem;
         }
         
@@ -161,7 +168,6 @@ body{
             font-size: 2rem;
         }
     }
-
 
     .Header-description{
 
@@ -225,12 +231,26 @@ body{
     }
 }
 
+@media (max-width: 2010px) {
+    .Header{
+        justify-content: center;
+        align-items: center;
+    }
+        
+}
+
+@media (max-width: 1024px) {
+    .Header{
+        justify-content: start;
+        align-items: start;
+    }
+}
+
+
 .About{
 
     display: grid;
     grid-template-columns: repeat(2,1fr);
-
-    border: outset var(--color-beige);
 
     .About-h2{
         
@@ -375,10 +395,20 @@ body{
             transition: all .3s ease;
         }
 
+        @media (max-width: 1024px){
+
+            .About-cursor{
+
+                display:  none;
+            }
+        }
+
     }
 
-    @media (max-width: 1315px) {
+    @media (max-width: 1310px) {
+
         .About-img{
+
             display: none;
         }
     }
@@ -394,8 +424,6 @@ body{
 
     gap: .625rem;
     padding: .625rem;
-
-    border: outset var(--color-beige);
 
     .Design-h2{
 
@@ -520,9 +548,10 @@ body{
                 color: var(--color-beige);
             }
         }
+
     }
 
-    @media (max-width: 1024px) {
+    @media (max-width: 1312px) {
 
         .Project-container{
             grid-template-columns: repeat(2,1fr);
@@ -555,8 +584,6 @@ body{
 
     gap: .625rem;
     padding: .625rem;
-
-    border: outset var(--color-beige);
 
     .Copy-h2{
 
@@ -714,8 +741,6 @@ body{
 
     gap: .625rem;
     padding: .625rem;
-
-    border: outset var(--color-beige);
 
     .Web-h2{
 
@@ -995,6 +1020,7 @@ body{
     font-family: var(--descriptions);
     color: var(--color-beige);
     font-size: 3rem;
+    padding: .1875rem;
     text-align: center;
 
     position: fixed;
@@ -1006,8 +1032,9 @@ body{
 @media (max-width: 480px) {
 
     .Back-Up{
+
         width: 3.5rem;
-        height: 3.5rem;
+        height: 3.7rem;
         visibility: visible;
     }
 }
