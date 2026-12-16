@@ -19,7 +19,7 @@
     /*Tamaños*/
     
     --titles-size: 5.625rem;
-    --description-size: 1.25rem;
+    --description-size: 1.15rem;
     --project-titles-size: 1.4375rem;
 }
 *{
@@ -303,7 +303,7 @@ body{
         
     }
 
-    @media (max-width: 768px) {
+    @media (max-width: 770px) {
 
         .About-h2{
             font-size: 3.125rem;
@@ -380,7 +380,7 @@ body{
         }
     }
 
-    @media (max-width: 760px) {
+    @media (max-width: 770px) {
 
         .About-tools{
             grid-template-columns: repeat(2,1fr);
@@ -391,10 +391,25 @@ body{
     @media (max-width: 480px) {
 
         .About-tools{
-            grid-template-columns: repeat(1,1fr);
+            grid-template-columns: repeat(2,1fr);
+
+            width: 95%;
+            margin-left: 2.3rem;
             gap: .625rem;
         }
     }
+
+    @media (max-width: 390px) {
+
+        .About-tools{
+            grid-template-columns: repeat(1,1fr);
+
+            margin-left: 2.3rem;
+            gap: .625rem;
+        }
+    }
+
+
 
     .About-img{
 
@@ -437,6 +452,12 @@ body{
     }
 
 }
+
+
+
+/* Acorde a Claude, para hacer que las celdas del grid no sean desiguales, se deb aplicar stretch en align-items 
+a la contenedora para que tengan la misma altura y un height del 100% a la celda de proyecto para que se ajuste; 
+al botón se le aplica un margin-top auto para que esté siempre pegado al borde inferior (no sé si es válido ya que no es recomendable usar alturas*/
 
 .Design{
 
@@ -502,7 +523,7 @@ body{
 
         display: grid;
         grid-template-columns: repeat(4,1fr);
-        align-items: center;
+        align-items: stretch;
 
         
         gap: .625rem;
@@ -516,7 +537,8 @@ body{
             flex-flow: column nowrap;
             justify-content: center;
             align-items: center;
-
+            
+            height: 100%;
             gap: .625rem;
             padding: .625rem;
             overflow: hidden;
@@ -543,8 +565,6 @@ body{
 
             .Project-description{
 
-                max-width: 31.25rem;
-
                 text-align: center;
 
                 font-family: var(--descriptions);
@@ -558,7 +578,7 @@ body{
                 border: .0625rem solid black;
                 
                 padding: .625rem;
-                margin-top: 1.25rem;
+                margin-top: auto;
                 text-align: center;
 
                 font-family: var(--descriptions);
@@ -594,7 +614,7 @@ body{
 
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 520px) {
 
         .Project-container{
             grid-template-columns: repeat(1,1fr);
@@ -666,10 +686,10 @@ body{
 
         display: grid;
         grid-template-columns: repeat(3,1fr);
-        align-items: center;
+        align-items: stretch;
         
         gap: .625rem;
-        padding: .625rem;
+        padding: 2.625rem;
 
         .Copy-project{
 
@@ -680,6 +700,7 @@ body{
             justify-content: center;
             align-items: center;
 
+            height: 100%;
             gap: .625rem;
             padding: .625rem;
 
@@ -703,7 +724,6 @@ body{
 
             .Project-description{
 
-                max-width: 490px;
                 text-align: center;
 
                 font-family: var(--descriptions);
@@ -718,7 +738,7 @@ body{
                 border: .0625rem solid var(--color-dark-blue);
                 
                 padding: .625rem;
-                margin-top: 1.25rem;
+                margin-top: auto;
                 text-align: center;
 
                 font-family: var(--descriptions);
@@ -741,7 +761,6 @@ body{
     @media (max-width: 1024px) {
 
         .Project-container{
-            margin: auto;
             grid-template-columns: repeat(1,1fr);
         }
         
@@ -750,6 +769,7 @@ body{
     @media (max-width: 768px) {
 
         .Project-container{
+            padding: .625rem;
             grid-template-columns: repeat(1,1fr);
         }
 
@@ -1043,28 +1063,22 @@ body{
 
 .Back-Up{
 
-    width: 4rem;
-    height: 4rem;
-    border: 0.0625rem solid var(--color-beige);
-    border-radius: 100%;
-    background-color: var(--color-light-blue);
-
-    font-family: var(--descriptions);
-    color: var(--color-beige);
-    font-size: 3rem;
-    text-align: center;
+    width: 10rem;
+    height: 1rem;
 
     position: fixed;
-    bottom: 1.5rem;
-    right: 1.5rem;
+    bottom: 7.5rem;
+    right: .3rem;
+
     visibility: hidden;
 }
+
 
 @media (max-width: 480px) {
 
     .Back-Up{
-        width: 3.5rem;
-        height: 3.5rem;
+        width: 10.5rem;
+        height: 0.5rem;
         visibility: visible;
     }
 }
