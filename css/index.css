@@ -341,7 +341,7 @@ body{
 
         @media (max-width: 480px) {
         .Description-p{
-            font-size: 1rem;
+            font-size: 1.1rem;
         }
     }
     }
@@ -450,6 +450,8 @@ body{
             
         }
     }
+
+    
 
 }
 
@@ -1073,12 +1075,22 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     visibility: hidden;
 }
 
+@media (max-width: 1024px) {
+
+    .Back-Up{
+        margin-right: -3rem;
+        width: 11.5rem;
+        height: 1rem;
+        visibility: visible;
+    }
+}
 
 @media (max-width: 480px) {
 
     .Back-Up{
-        width: 10.5rem;
-        height: 0.5rem;
+        margin-right: -2rem;
+        width: 9.5rem;
+        height: 0.1rem;
         visibility: visible;
     }
 }
