@@ -543,7 +543,8 @@ body{
 
             .Project-description{
 
-                max-width: 31.25rem;
+                width: 300px;
+                max-width: 100%;
 
                 text-align: center;
 
