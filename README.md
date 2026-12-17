@@ -41,8 +41,8 @@ Herramientas de trabajo relacionadas:
 
 ## Estructura
 
-```text
 portfolio_proyectofinal_/
+│
 ├── assets/
 │   ├── afinet-design.webp
 │   ├── autopublicacion-copy.webp
@@ -50,23 +50,29 @@ portfolio_proyectofinal_/
 │   ├── booklet-retro-design.webp
 │   ├── brandstocker-copy.webp
 │   ├── brandstocker-design.webp
+│   ├── boton-backup.webp
 │   ├── cursor-about.svg
 │   ├── favicon.webp
 │   ├── icon-adobe.png
 │   ├── icon-copy.png
 │   ├── icon-ia.png
 │   ├── icon-web.png
+│   ├── icon-retro-tape.svg
+│   ├── icons-retro-music.svg
 │   ├── portfolio-cover.webp
 │   ├── projects-design.webp
 │   ├── rocio-romero-profile.webp
 │   └── writeress-copy.webp
+│
 ├── css/
 │   └── index.css
+│
 ├── js/
 │   └── index.js
+│
 ├── index.html
+│
 └── README.md
-```
 
 ## Contacto
 
