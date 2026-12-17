@@ -847,10 +847,121 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         font-family: var(--descriptions);
         color: var(--color-dark-blue);
         font-size: var(--description-size);
+
+        .Web-stickers{
+            display: none;
+        }
+
+        @media (max-width: 1315px){
+
+            .Web-stickers{
+                display: block;
+                position: relative;
+
+                .Web-sticker-tape{
+
+                    position: absolute;
+
+                    width: 15.625rem;
+                    left: 4.0625rem;
+                    top: -2.5rem;
+                }
+
+                .Web-sticker-music{
+                        
+                    position: absolute;
+                    
+                    width: 15.625rem;
+                    right: 10.0625rem;
+                    top: 11.5rem;
+            }   }
+        
+        }
+
+        @media (max-width: 768px){
+
+            .Web-stickers{
+                display: block;
+                position: relative;
+
+                .Web-sticker-tape{
+
+                    position: absolute;
+
+                    width: 11.625rem;
+                    left: 1.0625rem;
+                    top: -2.5rem;
+                }
+
+                .Web-sticker-music{
+                        
+                    position: absolute;
+                   
+                    width: 13.625rem;
+                    right: 4.0625rem;
+                    top: 4.5rem;
+                }
+            }   
+        
+        }
+
+        @media (max-width: 500px){  
+
+            .Web-stickers{
+                display: block;
+                position: relative;
+
+                .Web-sticker-tape{
+
+                    position: absolute;
+
+                    width: 9.625rem;
+                    left: 2.0625rem;
+                    top: -1.5rem;
+                }
+
+                .Web-sticker-music{
+                        
+                    position: absolute;
+                   
+                    width: 9.625rem;
+                    right: 4.0625rem;
+                    top: 7.5rem;
+                }
+            }   
+        
+        }
+
+        @media (max-width: 480px){  
+
+            .Web-stickers{
+                display: block;
+                position: relative;
+
+                .Web-sticker-tape{
+
+                    position: absolute;
+
+                    width: 7.625rem;
+                    left: 1.0625rem;
+                    top: -1.5rem;
+                }
+
+                .Web-sticker-music{
+                        
+                    position: absolute;
+                   
+                    width: 8.625rem;
+                    right: 2.0625rem;
+                    top: 3.5rem;
+                }
+            }   
+        
+        }
         
         .Web-text{
 
-            width: 50%;
+            width: 60%;
 
         }
 
@@ -924,7 +1035,6 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             display: none;
         }
     }
-
     
 }
 
