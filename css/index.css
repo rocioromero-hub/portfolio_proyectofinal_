@@ -847,7 +847,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         font-family: var(--descriptions);
         color: var(--color-dark-blue);
         font-size: var(--description-size);
-
+        
         .Web-text{
 
             width: 50%;
@@ -889,7 +889,8 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         @media (max-width: 1315px) {
                 
             .Web-button{
-                width: 100%
+                width: 100%;
+
             }
         }
 
