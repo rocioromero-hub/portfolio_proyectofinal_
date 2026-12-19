@@ -1,3 +1,5 @@
+/* Variables globales: Colores, tipografñias y tamaños que si cambian aquí, cambian en toda la página */
+
 :root{
     scroll-behavior: smooth;
     font-size:100%;
@@ -22,6 +24,8 @@
     --description-size: 1.15rem;
     --project-titles-size: 1.4375rem;
 }
+
+/* RESET: elimina los valores por defecto */
 *{
     margin:0;
     padding:0;
@@ -74,14 +78,14 @@ body{
     background-color: var(--color-beige);
 }
 
+/* IMAGEN DE PORTADA: Ocupa todo el ancho de la página */
 .Cover{
 
     width: 100%;
-    background-image: url(../assets/portfolio-cover.webp);
 
 }
 
-
+/* Responsive a partir de pantallas de tablet hacia abajo */
 @media (max-width: 1024px){
 
     .Cover{
@@ -92,28 +96,10 @@ body{
 
 }
 
-@media (max-width: 768px){
-
-    .Cover{
-        
-       max-width: fit-content;
-       min-height: fit-content;
-    }
-}
-
-@media (max-width: 480px){
-
-    .Cover{
-        
-       max-width: fit-content;
-       min-height: fit-content;
-    }
-
-}
-
+/* CABECERA: Título, descripción y barra de navegación: alineado al centro en escritorio y alineado a la izquierda en pantallas pequeñas */
 .Header{
 
-    max-width: 1400px;
+    max-width: 87.5rem;
     margin: 0 auto;
     
     display: flex;
@@ -124,6 +110,7 @@ body{
     gap: 1.25rem;
     padding: .625rem;
 
+    /* Título en columna y alineados al centro */
     .Header-h1{
         
         display: flex;
@@ -144,6 +131,7 @@ body{
 
     }
 
+    /* Responsive para pantallas de tablet y móviles grandes y medianos; se alinea ala izquierda en estos tamaños para leerse mejor */
     @media (max-width: 1025px) {
         .Header-h1{
              
@@ -170,6 +158,7 @@ body{
         }
     }
 
+    /* Descripción alineado al centro en escritorio*/
     .Header-description{
 
         width: 100%;
@@ -182,6 +171,8 @@ body{
         color: var(--color-dark-blue);
         font-size: var(--description-size);
     }
+
+    /* Responsive para pantallas de tablet y móviles grandes y medianos se alinea ala izquierda en estos tamaños para más comodidad */
 
     @media (max-width: 1025px) {
         .Header-description{
@@ -206,6 +197,8 @@ body{
         }
     }
 
+    /* Barra de navegación:  */
+
     .Category{
 
         padding: .625rem;
@@ -219,6 +212,7 @@ body{
 
         gap: 1.25rem;
         
+        /* Estilos de lkos botones de la barra de navegación */
         .Category-button{
 
             padding: .625rem;
@@ -231,10 +225,11 @@ body{
             color: var(--color-dark-blue);
             font-size: var(--description-size);
 
-            transition: all .4s ease;
+            transition: background-color .4s ease, border-radius .4s ease, color .4s ease;
 
         }
 
+        /* Cambio de color, borde y color de fondo con hover cuando se pasa el ratón por encima */
         .Category-button:hover{
 
             border-radius: 2.5rem;
@@ -242,10 +237,9 @@ body{
             background-color: var(--color-light-blue);
             color: var(--color-beige);
         }
+        }  
         
-
-        }   
-
+        /* Responsive para pantallas medianas: pasa a dos columnas cuando alcanza el tamaño */
         @media (max-width: 480px) {
 
             .Category-intro{
@@ -259,6 +253,7 @@ body{
     }
 }
 
+/* Responsive de la cabecera completa para pantallas de tablet: todo se alinea a la izquierda */
 @media (max-width: 1025px) {
 
     .Header{
@@ -267,14 +262,16 @@ body{
     }
 }
 
+/* SOBRE MÍ: elementos en cuadricula y columna alineados a la izquierda */
 .About{
 
-    max-width: 1400px;
+    max-width: 87.5rem;
     margin: 0 auto;
 
     display: grid;
     grid-template-columns: repeat(2,1fr);
 
+    /* Título alineado a la izquierda y en columna */
     .About-h2{
         
         display: flex;
@@ -296,6 +293,7 @@ body{
         }
     }
 
+    /* Responsive en pantallas de tablet y móviles grandes y medianos: cuando alcanzan esos tamaños su tipografía disminuye */
     @media (max-width: 1024px) {
         .About-h2{
             font-size: 5rem;
@@ -317,6 +315,7 @@ body{
         }
     }
 
+    /* Descripción: en columna y centrados y alineados a la izquierda */
     .About-description{
 
         display: flex;
@@ -339,6 +338,8 @@ body{
             font-size: var(--description-size);
         }
 
+        /* Responsive para pantallas pequeñas: cuando alcanza este tamaño, el tamaño de la tipografía disminuye */
+
         @media (max-width: 480px) {
         .Description-p{
             font-size: 1.1rem;
@@ -346,6 +347,7 @@ body{
     }
     }
 
+    /* Cuadrícula de herramientas: 4 columnas en escritorio, 2 en tablet y pantallas grandes de móvil y 1 en pantallas pequeñas */
     .About-tools{
 
         display: grid;
@@ -354,6 +356,7 @@ body{
 
         padding: .625rem;
 
+        /* Estilos de cada icono */
         .Tool{
             
             border: .0625rem solid var(--color-dark-blue);
@@ -380,6 +383,7 @@ body{
         }
     }
 
+    /* Responsive de la cuadrícula: cambia a dos columnas en pantallas medianas y pequeñas, y a una en pantallas muy pequeñas */
     @media (max-width: 770px) {
 
         .About-tools{
@@ -409,8 +413,7 @@ body{
         }
     }
 
-
-
+    /* Imagen de perfil con position:relative para que el cursor se coloque sobre ella */
     .About-img{
 
         max-width: 37.5rem;
@@ -418,23 +421,28 @@ body{
 
         position: relative;
 
+        /* Cursor animado con position:absolute para que pueda moverse por la web */
         .About-cursor{
 
             width: 3.125rem;
+            right: 0;
+            bottom: 0;
 
             position: absolute;
-            transition: all .3s ease;
+            animation: moverCursor 2s ease-in-out infinite alternate;                     
         }
 
+        /* Responsive del cursor para que se oculte en pantallas por debajo de 1305px */
         @media (max-width: 1305px) {
         .About-cursor{
 
             display: none;
             
         }
-    }
+        }
     }
 
+    /* Responsive de la imagen de perfil que se centra en pantallas de 1305px y se oculta en pantallas menores de 1025px cuando no hay espacio */
     @media (max-width: 1305px) {
         .About-img{
 
@@ -450,20 +458,18 @@ body{
             
         }
     }
-
-    
-
 }
 
+/* Animación con keyframes del cursor */
+@keyframes moverCursor {
+    from { transform: translate(0, 0); }
+    to { transform: translate(-1020%, -1430%); }
+}
 
-
-/* Acorde a Claude, para hacer que las celdas del grid no sean desiguales, se deb aplicar stretch en align-items 
-a la contenedora para que tengan la misma altura y un height del 100% a la celda de proyecto para que se ajuste; 
-al botón se le aplica un margin-top auto para que esté siempre pegado al borde inferior (no sé si es válido ya que no es recomendable usar alturas*/
-
+/* DISEÑO GRÁFICO: elementos alineados a la izquierda y centrados en escritorio */
 .Design{
 
-    max-width: 1400px;
+    max-width: 87.5rem;
     margin: 0 auto;
 
     display: flex;
@@ -474,10 +480,11 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     gap: .625rem;
     padding: .625rem;
 
+    /* Titulo principal en columna y alineaod a la izquierda */
     .Design-h2{
 
         width: 100%;
-        max-width: 1000px;
+        max-width: 62.5rem;
         display: flex;
         flex-flow: column nowrap;
         justify-content: start;
@@ -498,6 +505,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+    /* Responsive para pantallas de tablet y móvil grande y pequeño: cuando alcnazan ese tamaño, su tipografía disminuye */
     @media (max-width: 1024px) {
 
         .Design-h2{
@@ -521,6 +529,10 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+    /* Grid de proyectos: 4 columnas en escritorio, 2 en pantallas de tablet y móviles medianos, y 1 en móviles pequeños;
+    Para que las celdas del grid no sean desiguales, se aplica stretch en align-items a la contenedora para que tengan la misma altura y un height del 100% 
+    a la celda de proyecto para que se ajuste; al botón se le aplica un margin-top auto para que esté siempre pegado al borde inferior */
+
     .Project-container{
 
         display: grid;
@@ -531,6 +543,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         gap: .625rem;
         padding: .625rem;
 
+        /* Estilos para las celdas de cada proyecto: alineado al centro y en columna  */
         .Design-project{
 
             border: .0625rem solid var(--color-dark-blue);
@@ -545,15 +558,17 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             padding: .625rem;
             overflow: hidden;
 
+            /* Efecto de escala de grises para las imágenes: cambian con un hover a color cuando se pasa el ratón por encima */
             .Project{
 
                 filter: grayscale(70%);
+                transition: filter .5s ease;
             }
 
-            .Project.isActive{
+            .Project:hover{
 
                 filter: grayscale(0%);
-                transition: all .5s ease;
+                
             }
 
             .Project-subtitle{
@@ -573,11 +588,12 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
                 color: var(--color-dark-blue);
                 font-size: var(--description-size);
             }
-
+            
+            /* Estilos del botón de redirección a cada proyecto: su color de fondo, de los textos y suborde cambian con un hover cuando se pasa el ratón por encima */
             .Project-button{
                 
                 width: 100%;
-                border: .0625rem solid black;
+                border: .0625rem solid var(--color-dark-blue);
                 
                 padding: .625rem;
                 margin-top: auto;
@@ -587,7 +603,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
                 color: var(--color-dark-blue);
                 font-size: var(--description-size);
 
-                transition: all .4s ease;
+                transition: background-color .4s ease, border-radius .4s ease, color .4s ease;
             }
 
             .Project-button:hover{
@@ -600,6 +616,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+    /* Respoonsive de la cuadrícula general para pantallas de tablet, medianas y pequeñas */
     @media (max-width: 1024px) {
 
         .Project-container{
@@ -624,9 +641,10 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     }
 }
 
+/* COPYWRITING: Elementos en columna centrados y alineados a la izquierda en escritorio */
 .Copy{
 
-    max-width: 1400px;
+    max-width: 87.5rem;
     margin: 0 auto;
 
     display: flex;
@@ -637,10 +655,12 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     gap: .625rem;
     padding: .625rem;
 
+
+    /* Título principal en columna, centrado y alineado a la izquierda */
     .Copy-h2{
 
         width: 100%;
-        max-width: 1500px;
+        max-width: 93.75rem;
 
         display: flex;
         flex-flow: column nowrap;
@@ -661,6 +681,8 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+
+    /* Responsive para pantallas de tablet, móvil mediano y pequeño: cuyando se alcanzan esos tamañlos, la tipografía reduce su tamaño */
     @media (max-width: 1024px) {
 
         .Copy-h2{
@@ -684,6 +706,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+    /* Grid de 3 columnas en escritorio y 1 en pantallas de tablet y móvil */
     .Project-container{
 
         display: grid;
@@ -706,15 +729,17 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             gap: .625rem;
             padding: .625rem;
 
+            /* Imagen de proyecto: se aplica un filtro de escala de grises que cambia a color un hover al pasar por encima el ratón */
             .Project{
 
                 filter: grayscale(70%);
+                transition: filter .5s ease;
             }
 
-            .Project.isActive{
+            .Project:hover{
 
                 filter: grayscale(0%);
-                transition: all .5s ease;
+
             }
     
             .Project-subtitle{
@@ -734,6 +759,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
 
             }
 
+            /* Botón de redireccióna los proyectos: cambia el color de la tipografía, del fondo y su borde al pasar el ratón por encima */
             .Project-button{
                 
                 width: 100%;
@@ -747,7 +773,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
                 color: var(--color-dark-blue);
                 font-size: var(--description-size);
 
-                transition: all .4s ease;
+                transition: background-color .4s ease, border-radius .4s ease, color .4s ease;
             }
 
             .Project-button:hover{
@@ -760,6 +786,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+    /* Responsive para pantallas de tablet y móvil */
     @media (max-width: 1024px) {
 
         .Project-container{
@@ -785,9 +812,10 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     }
 }
 
+/* DISEÑO WEB: Cuadrícula de 2 columnas en ecsritorio y a columna centrada y alineada al centro con flex en pantallas de tablet yt móvil */
 .Web{
 
-    max-width: 1400px;
+    max-width: 87.5rem;
     margin: 0 auto;
 
     width: 100%;
@@ -798,6 +826,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     gap: .625rem;
     padding: .625rem;
 
+    /* Título principal alineado y centrado a la izquierda, en columna */
     .Web-h2{
 
         display: flex;
@@ -814,6 +843,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
 
     }
 
+    /* Responsive para pantallas de tablet, alineando el texto al centro, y apra pantallas medianas y pequeñas de móvil, disminuyendo su tipografía */
     @media (max-width: 1315px) {
         .Web-h2{
 
@@ -835,6 +865,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+    /* Descripción: centrado al centro y alineaod a la izquierda, en columna */
     .Web-description{
 
         display: flex;
@@ -848,10 +879,13 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         color: var(--color-dark-blue);
         font-size: var(--description-size);
 
+        /* Imágenes de los stickers: ocultos en escritorio, aparecen en pantallas menores de 1315px */
         .Web-stickers{
             display: none;
         }
 
+        /* Responsive para pantallas menores de 1315px y pantallas medianas y pequeñas de móvil; lleva position:relative para que su position:absolute 
+        pueda colocarse y moverse por la contenedora */
         @media (max-width: 1315px){
 
             .Web-stickers{
@@ -965,12 +999,14 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
 
         }
 
+        /* Responsive del texto descriptivo: en pantalals de 480px, aumenta su tamaño para adpatrase a la pantalla */
         @media (max-width: 480px) {
             .Web-text{
                 width: 90%;
             }
         }
 
+         /* Botón de redirección del proyecto: en pantallas de scritorio, su tamaño es la mitad */
         .Web-button{
 
             width: 50%;
@@ -984,19 +1020,9 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             color: var(--color-dark-blue);
             font-size: var(--description-size);
 
-            transition: all .4s ease;
-
         }
 
-        .Web-button:hover{
-
-            border-radius: 2.5rem;
-
-            background-color: var(--color-light-blue);
-            color: var(--color-beige);
-
-        }
-
+        /* Responsive para el botón de redirección del proyecto: en pantallas menores a 1315px, aumenta su tamaño al 100% para ocupar la pantalla */
         @media (max-width: 1315px) {
                 
             .Web-button{
@@ -1014,6 +1040,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
 
     }
 
+     /* Responsive del texto descriptivo: en pantallas menores a 1315px, d¡se alinean y centran al centro */
     @media (max-width: 1315px) {
 
         .Web-description{
@@ -1023,6 +1050,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         }
     }
 
+     /* Imagen de proyecto, visible en pantallas de escritorio */
     .Web-img{
 
         max-width: 43.75rem;
@@ -1030,6 +1058,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         
     }
 
+    /* Responsive de la imagen del proyecto: en pantallas menores a 1315px, desaparece */
     @media (max-width: 1315px) {
         .Web-img{
             display: none;
@@ -1038,6 +1067,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     
 }
 
+ /* Responsive de la sección completa: en pantallas menores a 1315px, los elementos se centran y se alinean en el centro */
 @media (max-width: 1315px) {
 
     .Web{
@@ -1050,9 +1080,10 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     }
 }
 
+/* FOOTER: pie de página con los elementos centrados y alineados, en columna */
 .Footer{
 
-    max-width: 1400px;
+    max-width: 87.5rem;
     margin: 0 auto;
 
     display: flex;
@@ -1060,6 +1091,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
     justify-content: center;
     align-items: center;
 
+    /* Título y texto alineados y centrados, en columna */
     .Footer-description{
 
         display: flex;
@@ -1069,7 +1101,8 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
 
         gap: 1.25rem;
         padding: .625rem;
-    
+        
+        /* Título principal centrado y alineado, en columna */
         .Footer-h2{
 
             gap: .625rem;
@@ -1092,6 +1125,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             }
         }
 
+        /* Responsive para pantallas de tablet y medianas y pequeñas de móvil; cuando alcanzan esos tamaños, su tipografía disminuye */
         @media (max-width: 1024px) {
 
             .Footer-h2{
@@ -1114,6 +1148,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             }
         }
 
+        /* Texto descriptivo alineado al centro y al 40% de tamaño en escritorio para que no se alargue */
         .Footer-text{
 
             text-align: center;
@@ -1126,6 +1161,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             font-size: var(--description-size);
         }
 
+         /* Responsive para pantañas de móvil pequeñas, aumentando su tamaño al 80% para ocupar más espacio */
         @media (max-width: 480px){
             .Footer-text{
                 width: 80%;
@@ -1135,6 +1171,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
 
     }
 
+    /* REDES SOCIALES: Elementos alineados y centrados en fila */
     .Footer-socials{
 
         display: flex;
@@ -1145,6 +1182,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         gap: 1.25rem;
         margin-bottom: 1.25rem;
 
+        /* Etilos de los botones de redirección: cambian su color de fondo, de tipografía y su borde con un hover cuando se pasa el ratón por encima */
         .Socials-button{
 
             border: .0625rem solid var(--color-dark-blue);
@@ -1157,7 +1195,7 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
             color: var(--color-dark-blue);
             font-size: var(--description-size);
 
-            transition: all .4s ease;
+            transition: background-color .4s ease, border-radius .4s ease, color .4s ease;
 
         }
 
@@ -1174,39 +1212,36 @@ al botón se le aplica un margin-top auto para que esté siempre pegado al borde
         
 }
 
+/* BOTÓN "VOLVER A ARRIBA: Oculto en la cabecera hasta que se produce un  scroll de 1500px, programado en JS añadiendo la clase "isActive */
 .Back-Up{
 
     width: 10rem;
-    height: 1rem;
+    aspect-ratio: 1; 
+    border-radius: 50%;
 
     position: fixed;
-    bottom: 7.5rem;
-    right: .3rem;
+    bottom: -1.7rem;
+    right: -1.7rem;
 
     visibility: hidden;
 }
 
+/* Responsive para pantallas de tablet y de móvil pequeños: cuando alcanzan esos tamaños, sus tipografías disminuyen*/
 @media (max-width: 1024px) {
 
     .Back-Up{
-        margin-right: -3rem;
         width: 11.5rem;
-        height: 1rem;
-        visibility: visible;
     }
 }
 
 @media (max-width: 480px) {
 
     .Back-Up{
-        margin-right: -2rem;
         width: 9.5rem;
-        height: 0.1rem;
-        visibility: visible;
     }
 }
 
-.Back-Up.IsActive{
+.Back-Up.isActive{
 
     visibility: visible;
 }

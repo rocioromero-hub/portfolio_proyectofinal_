@@ -2,37 +2,51 @@
 <html lang="es">
 
 <head>
-  <!-- Metadatos -->
 
+  <!-- Metadatos -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta property="og:title" content="Rocío Romero │ Portfolio creativo">
+
+  <!-- Open Graph: vista previa en RRSS -->
+  <meta property="og:type" content="website">
   <meta property="og:description" content="Portfolio creativo de Rocío Romero, diseñadora, copywriter y community manager.">
   <meta property="og:url" content="https://rocioromero-hub.github.io/portfolio_proyectofinal_/">
-  <meta property="og:image" content="http://127.0.0.1:5501/assets/portfolio-cover.webp">
+  <meta property="og:image" content="https://rocioromero-hub.github.io/portfolio_proyectofinal_/assets/portfolio-cover.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://rocioromero-hub.github.io/portfolio_proyectofinal_/">
+  <meta name="twitter:title" content="Rocío Romero │ Portfolio creativo">
+  <meta name="twitter:description" content="Portfolio creativo de Rocío Romero, diseñadora, copywriter y community manager.">
+  <meta name="twitter:image" content="https://rocioromero-hub.github.io/portfolio_proyectofinal_/assets/portfolio-cover.webp">
+
+  <!-- Descripción para motores de búsqueda -->
+  
   <meta name="description" content="Portfolio creativo de Rocío Romero, diseñadora, copywriter y community manager.">
 
+  <!-- Título e icono de la pestaña -->
   <link rel="icon" href="assets/favicon.webp" type="image/webp">
   <title>Rocío Romero │ Portfolio creativo</title>
+
+  <!-- Hoja de estilos CSS y script de JS -->
   <link rel="stylesheet" href="css/index.css">
   <script src="js/index.js" defer></script>
+
+  <!-- Tipografías de Google Fonts: títulos y textos -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&family=Didact+Gothic&display=swap" rel="stylesheet">
+
 </head>
 
 
 <body>
 
-  <!-- Cover -->
-
+  <!-- Cover: imagen de portada; no lleva loading:"lazy" porque es la primera imagen que se ve -->
   <div class="Cover">
     <img src="assets/portfolio-cover.webp" alt="Imagen de portada" class="Cover-img">
   </div>
 
+  <!-- Cabecera: título, descripción y barra de navegación -->
   <header id="Header-back-to-top" class="Header">
     <h1 class="Header-h1">
       <span class="Header-name">My name is...</span> 
@@ -50,8 +64,7 @@
       la persona que buscas.
     </p>
 
-    <!-- Barra de navegación -->
-     
+    <!-- Barra de navegación: enlaces internos que redirigen a distintas secciones del portfolio -->
     <nav class="Category">
       <ul class="Category-intro">
         <li class="Category-list">
@@ -71,12 +84,11 @@
 
   </header>
   
-  <!-- Main -->
+  <!-- Main: contenido principal, dividido en secciones temáticas: Sobre Mí, Diseño Gráfico, Copywrting y Diseño Web -->
 
   <main>
 
-    <!-- Sobre Mí -->
-
+    <!-- Sobre Mí: descripción de mi CV -->
     <section id="About-Me" class="About">
       
       <div class="About-description">
@@ -96,8 +108,7 @@
         lo mejor de ella en cada proyecto.
         </p>
 
-        <!-- Iconos "Sobre mí" -->
-
+        <!-- Iconos "Sobre mí": herramientas utilizadas en mis proyectos -->
         <ul class="About-tools">
           <li class="Tool">
             <img loading="lazy" src="assets/icon-web.png" alt="Icono de diseño web" class="Tool-icon">
@@ -123,6 +134,7 @@
         </ul> 
       </div>
 
+      <!-- Imagen de perfil con cursor animado -->
       <div class="About-img">
         <div class="About-profile-img">
           <img loading="lazy" src="assets/rocio-romero-profile.webp" alt="Imagen Rocío Romero" class="Profile-img">
@@ -134,15 +146,16 @@
 
     </section>
 
-    <!-- Diseño Gráfico -->
-
+    <!-- Diseño Gráfico: sección de 4 proyectos de diseño viual -->
     <section id="Graphic-Design" class="Design">
       <h2 class="Design-h2">
         <span class="Design-title">Graphic design</span> 
         <span class="Design-subtitle">is my passion.</span>
       </h2>
 
+      <!-- Lista de proyetcos: se abren en otra pestaña -->
       <ul class="Project-container">
+        <!-- Proyecto 1: Bs y Podcast Days: diseño de creatividades para RRSS -->
         <li>
           <article class="Design-project">
             <a href="https://www.behance.net/gallery/216542991/DISENO-PARA-RRSS-BRANDSTOCKER-PODCAST-DAYS" target="_blank" rel="noopener noreferrer" class="Project-link" title="Explorar diseño">
@@ -158,6 +171,7 @@
           </article>
         </li>
 
+        <!-- Proyecto 2: "Rock the 80s": diseño de ilustraciones y maquetación para booklet de vinilo  -->
         <li>
           <article class="Design-project">
             <a href="https://www.behance.net/gallery/185310177/Rock-the-80s" target="_blank" rel="noopener noreferrer" class="Project-link" title="Explorar diseño">
@@ -173,6 +187,7 @@
           </article>
         </li>
 
+        <!-- Proyecto 3: Afinet World: diseño de flyers y material corporativo -->
         <li>
           <article class="Design-project">
             <a href="https://www.behance.net/gallery/181633463/AFINET-WORLDKITFREE-PROJECT" target="_blank" rel="noopener noreferrer" class="Project-link" title="Explorar diseño">
@@ -187,6 +202,8 @@
             </div>
           </article>
         </li>
+
+        <!-- Proyecto 4: Variedades: conjunto de proyectos personales y profesionales en mi propio perfil de RRSS -->
 
         <li>
           <article class="Design-project">
@@ -205,7 +222,7 @@
       </ul>
     </section>
 
-    <!-- Copywriting -->
+    <!-- Copywriting: 3 proyectos de redacción y escritura creativa -->
 
     <section id="Copywriting" class="Copy">
       <h2 class="Copy-h2">
@@ -213,7 +230,11 @@
         <span class="Copy-subtitle">I'm a copywriter!</span>
       </h2>
 
+      <!-- Lista de proyectos que redirigen apágina web externa -->
+
       <ul class="Project-container">
+
+        <!-- Proyecto 1: BrandStocker: Redacción de guion para episodios de podcast -->
         <li>
           <article class="Copy-project">
             <a href="https://www.brandstocker.com/buff-y-el-origen-de-las-bragas-de-cuello/" target="_blank" rel="noopener noreferrer" class="Project-link" title="Sigue leyendo">
@@ -229,6 +250,7 @@
           </article>
         </li>
 
+        <!-- Proyecto 2: Writeress: Redacción de copies para RRSS para agencia literaria ficticia -->
         <li>
           <article class="Copy-project">
             <a href="https://www.behance.net/gallery/243306227/COPYWRITING-PARA-RRSS-WRITERESS" target="_blank" rel="noopener noreferrer" class="Project-link" title="Sigue leyendo">
@@ -244,6 +266,7 @@
           </article>
         </li>
 
+        <!-- Proyecto 3: Autopublicación: proyectos personales de autopublicaicón, diseño y maquetación de novelas y libros -->
         <li>
           <article class="Copy-project">
             <a href="https://linktr.ee/rocioivearsa?utm_source=linktree_profile_share&ltsid=e70855e2-6109-4103-8904-2b03f7a025a8" target="_blank" rel="noopener noreferrer" class="Project-link" title="Explorar perfil">
@@ -261,10 +284,12 @@
       </ul>
     </section>
 
-    <!-- Diseño Web -->
+    <!-- Diseño Web: presentación de La Bitácora Friki (página diseñada con IA) -->
 
     <section id="Web-Design" class="Web">
       <div class="Web-description">
+
+        <!-- Stickers decorativos que solo se muestran en pantallas menores de 1315px -->
         <div class="Web-stickers">
           <div class="Web-sticker-tape">
             <img loading="lazy" src="assets/icon-retro-tape.svg" alt="Sticker de cinta retro" class="Tape-img">
@@ -284,14 +309,16 @@
           revivirlo tantas veces como quieras.
         </p>
         <div class="Web-button">
-          <a href="#" class="Project-link" title="Ver proyecto">¡Regresemos al futuro!</a>
+          <span class="Web-button-copy">¡Próximamente!</span>
         </div>
       </div>
+
+      <!-- Imagen estética el proyecto, desaparece en pantallas medianas y pequeñas -->
       <img loading="lazy" src="assets/bitacora-friki-mockup.webp" alt="La Bitácora Friki" class="Web-img">
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Footer: call to action para contacto y enlaces a redes -->
 
   <footer class="Footer">
     <div class="Footer-description">
@@ -303,6 +330,7 @@
       sacar lo mejor de ella en cada proyecto.</p>
     </div>
     
+    <!-- Enlaces a RRSS -->
     <div class="Footer-socials">
       <div class="Socials-button">
         <a href="https://www.linkedin.com/in/rocioromerogarciacreative/" target="_blank" rel="noopener noreferrer" class="Project-link" title="Linkedin">Linkedin</a>
@@ -313,9 +341,11 @@
     </div>
   </footer>
 
-   <div class="Back-Up IsActive">
+  <!-- Botón "Volver arriba" -->
+
+  <div class="Back-Up">
     <a href="#Header-back-to-top">
-      <img loading="lazy" src="assets/boton-backup.webp" alt="Botón Back-up">
+      <img loading="lazy" src="assets/boton-backup.webp" alt="Volver a arriba">
     </a>
   </div>
   
