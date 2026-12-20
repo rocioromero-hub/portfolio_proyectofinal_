@@ -1020,6 +1020,17 @@ body{
             color: var(--color-dark-blue);
             font-size: var(--description-size);
 
+            transition: background-color .4s ease, border-radius .4s ease, color .4s ease;
+
+        }
+
+        .Web-button:hover{
+
+            border-radius: 2.5rem;
+
+            background-color: var(--color-light-blue);
+            color: var(--color-beige);
+
         }
 
         /* Responsive para el botón de redirección del proyecto: en pantallas menores a 1315px, aumenta su tamaño al 100% para ocupar la pantalla */
