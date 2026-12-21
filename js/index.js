@@ -3,20 +3,25 @@
 
 (() => {
 
-    const backUp = document.querySelector (`.Back-Up`)
+    const backUp = document.querySelector (`.Back-Up`);
+    const cover = document.querySelector (`.Cover`);
 
-    // "scroll" se activa cada vez que la persona desliza la página
-    window.addEventListener("scroll", () => {
+    const observerHandler = ([entry]) => {
 
-        // "scrollY" muestra los px que se ha desplazado la página desde arriba
-        if (window.scrollY > 1500) {
-        backUp.classList.add("isActive");
+        // si la portada es visible, se oculta el botón
+        if (entry.isIntersecting) {
+            backUp.classList.remove("isActive");
         } 
+
+        // cuando la portada desparece, aparece el botón
     
         else {
-        backUp.classList.remove("isActive");
+            backUp.classList.add("isActive");
         }    
-    })
+    }
+    // el observador se activa solo si identifica la portada en pantalla
+   const observer = new IntersectionObserver (observerHandler);
+    observer.observe(cover);
 })()
     
     
