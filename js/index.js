@@ -17,6 +17,6 @@
         backUp.classList.remove("isActive");
         }    
     })
-})
+})()
     
     
