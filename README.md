@@ -47,9 +47,9 @@ portfolio_proyectofinal_/
 │   ├── afinet-design.webp
 │   ├── autopublicacion-copy.webp
 │   ├── bitacora-friki-mockup.webp
-│   ├── booklet-retro-design.webp
+│   ├── booklet-design.webp
 │   ├── brandstocker-copy.webp
-│   ├── brandstocker-design.webp
+│   ├── bs-design.webp
 │   ├── boton-backup.webp
 │   ├── cursor-about.svg
 │   ├── favicon.webp
