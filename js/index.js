@@ -1,5 +1,5 @@
 // BOTÓN "VOLVER ARRIBA"
-// Se muestra al bajar 1500px y se oculta al volver a la cabecera
+// Se muestra cuando desparece la portada de la pantalla
 
 (() => {
 
